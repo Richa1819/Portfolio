@@ -186,12 +186,42 @@ gap:30px;
 margin-bottom:40px;
 padding:25px;
 border-radius:15px;
+transition:all .35s ease;
+cursor:pointer;
+
+}
+
+.project:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 22px 45px rgba(107,79,59,.18);
+
+    border-color:#C97B3D;
+
 }
 
 .project img{
 width:250px;
 border-radius:12px;
 object-fit:cover;
+transition:.35s;
+}
+
+.project:hover img{
+
+    transform:scale(1.04);
+
+}
+
+.project-link{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    display:block;
+
 }
 
 .tech{
@@ -567,3 +597,4 @@ border-radius:10px;
     color:#666;
 
 }
+
